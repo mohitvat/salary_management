@@ -1,0 +1,9 @@
+/* Global styles. */
+.num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
